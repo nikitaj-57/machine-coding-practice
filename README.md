@@ -1,0 +1,1 @@
+To start a new project, use command : npm create vite@5 proj-name -- --template react
