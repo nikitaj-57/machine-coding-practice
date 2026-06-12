@@ -8,7 +8,6 @@ function App() {
   const [time, setTime] = useState(0);
   const timerRef = useRef();
   const handlestart = () => {
-    debugger;
     timerRef.current = setInterval(() => {
       setTime((t) => t + 1);
     }, 1000);
